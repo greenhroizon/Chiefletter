@@ -548,3 +548,36 @@ button, a, input, textarea, summary { -webkit-tap-highlight-color: transparent; 
   html { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+.article-feedback,
+.tool-feedback {
+  margin: 3rem 0 1.5rem;
+  padding: clamp(1.1rem, 3vw, 1.8rem);
+  border: 1px solid var(--line, #dedede);
+  border-radius: 12px;
+  background: var(--surface, #f7f7f6);
+}
+
+.article-feedback h2,
+.tool-feedback h2 {
+  margin: .35rem 0 .7rem;
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+}
+
+.article-feedback p,
+.tool-feedback p {
+  max-width: 68ch;
+}
+
+.article-feedback a,
+.tool-feedback a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-weight: 600;
+}
+
+.author-detail-note {
+  max-width: 62ch;
+  color: #686868;
+  font-size: .9rem;
+}

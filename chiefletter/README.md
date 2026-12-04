@@ -1,8 +1,8 @@
 # Chiefletter
 
-Chiefletter is a responsive, static technology publication. The home page includes searchable stories and category filters. Article content lives in the article source files. `node build.js` creates each article as a static page under `articles/<slug>/index.html`, puts the newest 12 story cards into the homepage HTML, and refreshes `sitemap.xml` using `site.config.json`.
+Chiefletter is a responsive, static technology publication. The homepage includes all 54 article cards in its HTML, with search and category filters as progressive enhancements. `node build.js` creates 53 article pages as files under `articles/<slug>/index.html`; the separately maintained pull request guide is the 54th page. The build also refreshes the author page, 44 tool pages, article index, and sitemap using `site.config.json`.
 
-The publication contains 54 static article pages. Each page has its own URL, table of contents, FAQ content, and an activity selected for its topic category. The build writes these pages to disk; the browser does not generate article pages at runtime. The Workbench at `tools.html` links to 44 individual browser utilities under `tools/<slug>/`. Tool pages include instructions, use cases, limits, FAQs, and sample input. Tool input stays on the reader's device.
+Each article page has its own URL, table of contents, FAQ content, and a worksheet built from that article's section headings. Technical guides link to primary references where available. Article and tool pages include a direct correction and feedback link. Tool pages include instructions, use cases, limits, FAQs, and browser-based examples. Tool input stays on the reader's device.
 
 ## Publishing notes
 
@@ -18,4 +18,4 @@ The publication contains 54 static article pages. Each page has its own URL, tab
 
 ## Preview
 
-Open `index.html` in a browser or serve the folder with a static web server. Article content lives in `articles.js`, `new-articles.js`, and `article-examples.js`. Re-run `node build.js` after editing article or tool source files.
+Open `index.html` in a browser or serve the folder with a static web server. Article content lives in `articles.js`, `new-articles.js`, `today-articles.js`, and the article detail files, including `article-reference-links.js`. Tool copy lives in `tool-content.js` and `extra-tool-content.js`. Re-run `node build.js` after editing article or tool source files.
